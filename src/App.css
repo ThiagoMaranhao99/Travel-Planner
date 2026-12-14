@@ -303,8 +303,9 @@
   border-radius: var(--radius);
   background: var(--bg);
   font-size: 17px;
+  transition: box-shadow 0.3s var(--ease);
 }
-.city-search-field input:focus { outline: none; box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.35); }
+.city-search-field input:focus { outline: none; box-shadow: 0 0 10px 2px rgba(255, 255, 255, 0.5); }
 .city-search-field input::placeholder { color: var(--muted); opacity: 1; }
 .city-search-icon { position: absolute; left: 18px; top: 20px; color: var(--muted); }
 .city-search-loader { position: absolute; right: 18px; top: 21px; color: var(--muted); }
