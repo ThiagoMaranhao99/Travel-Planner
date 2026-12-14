@@ -26,7 +26,7 @@ export default function Home({ plans, onOpen, onDelete }) {
   return (
     <main className="page home">
       <section className="hero">
-        <img className="hero-img" src="/hero.jpg" alt="Baía dos Porcos e o Morro Dois Irmãos, em Fernando de Noronha" fetchPriority="high" />
+       <img className="hero-img" src={`${import.meta.env.BASE_URL}hero.jpg`} alt="Baía dos Porcos e o Morro Dois Irmãos, em Fernando de Noronha" fetchPriority="high" />
         <div className="container hero-inner fade-up">
           <h1>Planeje sua viagem com Travel Planner</h1>
           <CitySearch onSelect={onOpen} />
